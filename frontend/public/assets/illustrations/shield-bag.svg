@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 200" fill="none">
+  <defs>
+    <linearGradient id="shieldGrad" x1="50" y1="20" x2="180" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="yellowBag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="130" cy="176" rx="85" ry="12" fill="#2E1065" opacity="0.45"/>
+  <!-- Shield -->
+  <path d="M122 20l68 24v52c0 46-28 74-68 88-40-14-68-42-68-88V44l68-24Z" fill="url(#shieldGrad)" stroke="#DDD6FE" stroke-width="4"/>
+  <path d="M96 98l18 18 36-38" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Yellow % Shopping Bag in front -->
+  <path d="M168 106c0-14 22-14 22 0" stroke="#FEF08A" stroke-width="4" fill="none"/>
+  <rect x="148" y="106" width="64" height="68" rx="10" fill="url(#yellowBag)" stroke="#FEF9C3" stroke-width="2"/>
+  <text x="180" y="152" text-anchor="middle" font-family="Poppins, sans-serif" font-weight="800" font-size="28" fill="#FFFFFF">%</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 180" fill="none">
+  <rect width="240" height="180" rx="16" fill="#EFF6FF"/>
+  <ellipse cx="120" cy="152" rx="54" ry="8" fill="#BFDBFE"/>
+  <rect x="74" y="24" width="60" height="120" rx="12" fill="#1E293B" stroke="#0F172A" stroke-width="3"/>
+  <rect x="79" y="32" width="50" height="104" rx="7" fill="url(#phGrad)"/>
+  <rect x="114" y="28" width="54" height="116" rx="12" fill="#3B82F6" stroke="#1D4ED8" stroke-width="2.5"/>
+  <rect x="122" y="36" width="18" height="34" rx="6" fill="#1E3A8A"/>
+  <circle cx="131" cy="44" r="4" fill="#93C5FD"/>
+  <circle cx="131" cy="56" r="4" fill="#93C5FD"/>
+  <defs>
+    <linearGradient id="phGrad" x1="79" y1="32" x2="129" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#7C3AED"/>
+    </linearGradient>
+  </defs>
+</svg>

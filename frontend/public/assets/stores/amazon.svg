@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" fill="none">
+  <rect width="140" height="44" rx="10" fill="#FFF7ED"/>
+  <text x="70" y="25" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="16" fill="#111827">amazon</text>
+  <path d="M44 31c15 6 37 6 52-1" stroke="#FF9900" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M92 28l5 2-2 5" stroke="#FF9900" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

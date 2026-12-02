@@ -1,0 +1,10 @@
+<?php
+
+// Convenience proxy so running `php artisan ...` from the project root forwards to `backend/artisan`.
+$backendDir = __DIR__.DIRECTORY_SEPARATOR.'backend';
+chdir($backendDir);
+
+$_SERVER['SCRIPT_FILENAME'] = $backendDir.DIRECTORY_SEPARATOR.'artisan';
+$_SERVER['PHP_SELF'] = $backendDir.DIRECTORY_SEPARATOR.'artisan';
+
+require $backendDir.DIRECTORY_SEPARATOR.'artisan';

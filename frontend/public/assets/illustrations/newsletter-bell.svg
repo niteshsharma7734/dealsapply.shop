@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150" fill="none">
+  <ellipse cx="90" cy="130" rx="64" ry="10" fill="#2E1065" opacity="0.4"/>
+  <!-- Orange Envelope -->
+  <rect x="24" y="42" width="124" height="82" rx="14" fill="#F59E0B" stroke="#FDE68A" stroke-width="2"/>
+  <path d="M36 42l50-24 50 24" fill="#FFFBEB"/>
+  <path d="M24 52l62 42 62-42" stroke="#FDE68A" stroke-width="3" fill="#FBBF24"/>
+  <!-- Golden Notification Bell -->
+  <g transform="translate(106,12) rotate(12)">
+    <path d="M24 6a16 16 0 0 1 16 16v12l6 8H2l6-8V22A16 16 0 0 1 24 6Z" fill="#FACC15" stroke="#FEF08A" stroke-width="2"/>
+    <circle cx="24" cy="46" r="5" fill="#D97706"/>
+  </g>
+</svg>

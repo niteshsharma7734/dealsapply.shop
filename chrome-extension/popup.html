@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SmartShop Extension</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="ss-popup-body">
+    <div class="ss-popup-header">
+      <div>
+        <h1>SmartShop</h1>
+        <p>Price History &amp; Coupons</p>
+      </div>
+      <span id="ss-auth-badge" class="ss-badge">Guest</span>
+    </div>
+
+    <div class="ss-tabs">
+      <button type="button" class="ss-tab active" data-tab="tracker">Tracker</button>
+      <button type="button" class="ss-tab" data-tab="coupons">Coupons</button>
+      <button type="button" class="ss-tab" data-tab="drops">Drops</button>
+      <button type="button" class="ss-tab" data-tab="account">Account</button>
+    </div>
+
+    <div id="tab-tracker" class="ss-panel active">
+      <p id="current-page-status" class="ss-muted">Inspecting active tab...</p>
+      <div id="current-product-card"></div>
+    </div>
+
+    <div id="tab-coupons" class="ss-panel">
+      <div id="coupons-container" class="ss-list">Loading coupons...</div>
+    </div>
+
+    <div id="tab-drops" class="ss-panel">
+      <div id="drops-container" class="ss-list">Loading recent drops...</div>
+    </div>
+
+    <div id="tab-account" class="ss-panel">
+      <label class="ss-label">API Base URL</label>
+      <input id="api-base-input" type="url" class="ss-input" placeholder="http://127.0.0.1:8000/api" />
+
+      <label class="ss-label">Extension Sync Token (from Profile page)</label>
+      <input id="token-input" type="password" class="ss-input" placeholder="Paste Bearer token" />
+
+      <label class="ss-checkbox">
+        <input id="consent-checkbox" type="checkbox" />
+        <span>Allow coupon auto-fill on supported checkout pages</span>
+      </label>
+
+      <button id="save-settings-btn" type="button" class="ss-btn ss-btn-primary" style="width:100%;margin-top:8px;">
+        Save &amp; Connect Account
+      </button>
+      <p id="account-feedback" class="ss-feedback"></p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

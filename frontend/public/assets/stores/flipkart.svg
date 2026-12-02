@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" fill="none">
+  <rect width="140" height="44" rx="10" fill="#EFF6FF"/>
+  <rect x="16" y="11" width="22" height="22" rx="6" fill="#2874F0"/>
+  <path d="M25 26v-8h5m-5 4h4" stroke="#FACC15" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="82" y="27" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="15" fill="#1D4ED8">Flipkart</text>
+</svg>

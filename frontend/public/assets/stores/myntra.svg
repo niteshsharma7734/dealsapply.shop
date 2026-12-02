@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 44" fill="none">
+  <rect width="140" height="44" rx="10" fill="#FDF2F8"/>
+  <path d="M20 29V15l7 9 7-9v14" stroke="#FF3F6C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="27" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="15" fill="#111827">Myntra</text>
+</svg>

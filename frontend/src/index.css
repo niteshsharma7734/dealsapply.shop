@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+    --font-display: 'Poppins', 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #160c38;
+  }
+
+  .dark body {
+    background-color: #0b0718;
+    color: #f3f4f6;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.smart-gradient {
+  background: radial-gradient(circle at 20% 20%, rgba(168, 85, 247, 0.45) 0%, rgba(76, 29, 149, 0) 55%),
+              radial-gradient(circle at 85% 75%, rgba(124, 58, 237, 0.55) 0%, rgba(46, 16, 101, 0) 50%),
+              linear-gradient(125deg, #22095b 0%, #5218ba 52%, #33107d 100%);
+}
+
+.smart-gradient-btn {
+  background: linear-gradient(90deg, #3b0ca3 0%, #6d28d9 100%);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+}
+
+.smart-gradient-btn:hover {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+  box-shadow: 0 10px 24px -8px rgba(76, 29, 149, 0.55);
+}
+
+.hero-aura {
+  background: radial-gradient(circle at 82% 38%, rgba(167, 139, 250, 0.25) 0%, rgba(255, 255, 255, 0) 52%),
+              radial-gradient(circle at 12% 18%, rgba(233, 213, 255, 0.35) 0%, rgba(255, 255, 255, 0) 45%),
+              linear-gradient(180deg, #faf7ff 0%, #ffffff 100%);
+}
+
+.dark .hero-aura {
+  background: radial-gradient(circle at 80% 35%, rgba(139, 92, 246, 0.25) 0%, rgba(11, 7, 24, 0) 55%),
+              linear-gradient(180deg, #130b29 0%, #0b0718 100%);
+}
